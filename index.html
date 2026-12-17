@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>Dexify, inteligência que resolve</title>
 <meta name="claude:search" content="Página de vendas da Dexify, agência de marketing e soluções com inteligência artificial sob medida. Mostra os serviços, o método em quatro etapas e um quiz curto que leva o visitante ao WhatsApp com o pedido já escrito. Visual escuro, preto com detalhes em ciano, com animações ao rolar a página.">
 <meta name="description" content="Marketing e soluções com IA sob medida para a sua empresa. Responda 5 perguntas e fale com a Dexify no WhatsApp.">
@@ -12,8 +12,10 @@
 <style>
 :root{color-scheme:dark;--bg:#000;--bg2:#070b0c;--card:#0c1214;--line:#1b2629;--ink:#fff;--mute:#a7b3b6;--cy:#00ffff;--cy2:#00c8d4}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:hidden;touch-action:pan-y;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden;position:relative;width:100%;touch-action:pan-y;overscroll-behavior-x:none;-webkit-font-smoothing:antialiased}
+section,header,footer,.marquee{overflow-x:clip}
+@media(max-width:860px){.rv.l,.rv.r{transform:translateY(30px)}}
 h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
 h1{font-size:clamp(36px,6.2vw,68px);font-weight:700}
 h2{font-size:clamp(30px,4.4vw,50px);font-weight:700}
@@ -278,7 +280,7 @@ footer img{height:26px;width:auto}
 @keyframes w{to{opacity:1;transform:none}}
 
 /* quiz */
-#quiz{position:fixed;inset:0;z-index:100;display:none;background:rgba(0,0,0,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);overflow-y:auto;padding:20px}
+#quiz{position:fixed;inset:0;touch-action:pan-y;z-index:100;display:none;background:rgba(0,0,0,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);overflow-y:auto;padding:20px}
 #quiz.open{display:grid;place-items:center}
 .qbox{position:relative;width:min(620px,100%);background:#0a1012;border:1px solid #1f3236;border-radius:26px;padding:clamp(22px,4vw,38px);box-shadow:0 30px 100px -20px rgba(0,255,255,.25);animation:pop .35s cubic-bezier(.2,.8,.2,1)}
 @keyframes pop{from{opacity:0;transform:translateY(20px) scale(.97)}}
